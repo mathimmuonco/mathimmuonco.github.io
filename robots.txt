@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://mathimmuonco.github.io/sitemap.xml
+Sitemap: https://mathimmuonco.unifei.edu.br/sitemap.xml
